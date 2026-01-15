@@ -1,0 +1,67 @@
+# Xcelium simulation artifacts
+xcelium.d/
+*.history
+xrun.log
+xrun.history
+*.key
+*.shm/
+*.dsn
+*.trn
+cov_work/
+*.ucd
+*.ucm
+*.flg
+.probeFlags.flg
+.reinvoke_save/
+.verisium_debug_auto_save/
+REINVOKE_SIMVISION
+ida.db/
+simvisdbutil.log
+verilog.dump
+
+# Waveform files
+*.vcd
+*.fsdb
+*.wlf
+*.shm
+
+# Simulation working directory (created by scripts)
+sim/
+
+# Coverage files
+*.vdb
+urgReport/
+
+# Debug logs
+verisium_debug_logs/
+verisium_debug_logs_backup/
+*.pid
+command.history
+history.py
+replay.py
+session_info_*
+
+# Build artifacts
+work/
+worklib/
+INCA_libs/
+*.log
+*.err
+
+# Temporary files
+*.tmp
+*.bak
+*~
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled files
+*.o
+*.so
+*.a
+*.exe
